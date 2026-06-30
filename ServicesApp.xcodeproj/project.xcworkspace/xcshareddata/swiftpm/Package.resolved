@@ -1,0 +1,15 @@
+{
+  "originHash" : "7ab358815ce6d509723f9fda35f93e7b9f239b09f327ef08f46489edcfb6dc90",
+  "pins" : [
+    {
+      "identity" : "servicessampledata",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/sabari-zuper/ServicesSampleData.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "19be785f892b47f5c6486e403e575d049b83d309"
+      }
+    }
+  ],
+  "version" : 3
+}
